@@ -1,10 +1,10 @@
 {
   "name": "@merlinsoftware/opencode-plugin",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "type": "module",
   "license": "UNLICENSED",
   "engines": {
-    "opencode": ">=2.2.7"
+    "opencode": ">=2.4.5"
   },
   "exports": {
     ".": "./index.js",
